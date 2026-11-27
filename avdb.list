@@ -3,9 +3,6 @@ DOMAIN-SUFFIX,jdforrepam.com,PROXY
 DOMAIN-SUFFIX,c0.jdbstatic.com,PROXY
 DOMAIN-SUFFIX,tp.spfcas.com,PROXY
 
-# 封面拼接（建议代理，必须使用日本节点）
-DOMAIN-SUFFIX,pics.dmm.co.jp,PROXY
-DOMAIN-SUFFIX,awsimgsrc.dmm.co.jp,PROXY
 
 # 播放源
 DOMAIN-SUFFIX,jable.tv,PROXY
@@ -18,8 +15,3 @@ DOMAIN-SUFFIX,missav.ai,PROXY
 DOMAIN-SUFFIX,fourhoi.com,PROXY
 DOMAIN-SUFFIX,image.mgstage.com,PROXY
 
-# 115 网盘（直连）
-DOMAIN-SUFFIX,115.com,DIRECT
-DOMAIN-SUFFIX,webapi.115.com,DIRECT
-DOMAIN-SUFFIX,v.115.com,DIRECT
-DOMAIN-SUFFIX,cpats01.115.com,DIRECT
